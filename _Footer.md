@@ -1,0 +1,1 @@
+### Try AESJniEncrypt for free (demo footer)
